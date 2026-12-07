@@ -1,4 +1,4 @@
-target = 2000000
+target = 200000000
 saved = 0
 months_left = 48
 days_left = months_left * 30
